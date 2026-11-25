@@ -1,0 +1,25 @@
+{
+  "no": "036",
+  "lane": 2,
+  "name": "基于SpringBoot+Vue的旅拍预约与修片交付管理系统",
+  "stages": {
+    "design": "done",
+    "build": "done",
+    "verify": "done",
+    "record": "done"
+  },
+  "ports": {
+    "backend": 8081,
+    "frontend": 5171
+  },
+  "db": "new_036",
+  "maven_repo": "E:/rep-lane2",
+  "updated": "2026-11-01 15:04:44",
+  "deliverables": {
+    "design_pages": 27,
+    "design_mocks": 27,
+    "verify_shots": 29,
+    "video_seconds": 283
+  },
+  "state_fixed": "2026-11-02 手动补齐：产物已核验（截图/视频/sql/前后端齐全），原状态记录未写回"
+}

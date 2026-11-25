@@ -1,0 +1,66 @@
+server:
+  port: 8081
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  application:
+    name: travelshot-studio
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/new_036?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+    username: root
+    password: 123456
+    hikari:
+      maximum-pool-size: 12
+      minimum-idle: 2
+      connection-timeout: 8000
+  redis:
+    host: 127.0.0.1
+    port: 6379
+    timeout: 800ms
+    lettuce:
+      pool:
+        max-active: 4
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 60MB
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+  mapper-locations: classpath*:/mapper/**/*.xml
+
+app:
+  jwt:
+    secret: travelshot-studio-booking-retouch-jwt-secret-2026
+    expire-hours: 12
+  upload-dir: ../uploads
+  # 业务参数：与需求文档「关键业务规则」一一对应，改这里即可全站生效
+  biz:
+    extra-price: 80          # 加选单价（元/张）
+    extra-approve-ratio: 0.5 # 加选超过套餐精修张数的 50% 需店长审核
+    free-rework: 2           # 免费返工次数
+    rework-price: 50         # 超次返工单价（元/次）
+    deposit-ratio: 0.3       # 定金比例（锁定档期）
+
+logging:
+  level:
+    com.travelshot: info
+    root: warn
+  file:
+    name: ../logs/travelshot.log

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>客户门户 · 旅拍智约</title>
+<link rel="stylesheet" href="mock.css">
+<style></style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <defs>
+    <style>
+      symbol { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <symbol id="i-dashboard" viewBox="0 0 24 24">
+    <rect x="3" y="3" width="7.5" height="7.5" rx="1.6"/>
+    <rect x="13.5" y="3" width="7.5" height="4.5" rx="1.6"/>
+    <rect x="13.5" y="10.5" width="7.5" height="10.5" rx="1.6"/>
+    <rect x="3" y="13.5" width="7.5" height="7.5" rx="1.6"/>
+  </symbol>
+
+  <symbol id="i-package" viewBox="0 0 24 24">
+    <path d="M3 8.5 12 3l9 5.5v7L12 21l-9-5.5z"/>
+    <path d="M3 8.5 12 14l9-5.5M12 14v7"/>
+  </symbol>
+
+  <symbol id="i-camera" viewBox="0 0 24 24">
+    <path d="M3 8.5h3l1.6-2.2h8.8L18 8.5h3v10.5H3z"/>
+    <circle cx="12" cy="13.5" r="3.4"/>
+  </symbol>
+
+  <symbol id="i-calendar" viewBox="0 0 24 24">
+    <rect x="3.5" y="5" width="17" height="16" rx="2"/>
+    <path d="M3.5 10h17M8 3v4M16 3v4"/>
+    <path d="M8 14h2.5M13.5 14H16M8 17.5h2.5"/>
+  </symbol>
+
+  <symbol id="i-order" viewBox="0 0 24 24">
+    <path d="M6 3h9l4 4v14H6z"/>
+    <path d="M15 3v4h4M9 12h6M9 16h4"/>
+  </symbol>
+
+  <symbol id="i-image" viewBox="0 0 24 24">
+    <rect x="3.5" y="4.5" width="17" height="15" rx="2"/>
+    <circle cx="8.6" cy="9.6" r="1.6"/>
+    <path d="M3.5 16.5 9 12l3.6 3.2L16 12.5l4.5 4"/>
+  </symbol>
+
+  <symbol id="i-brush" viewBox="0 0 24 24">
+    <path d="M4 20c2.6.4 4.2-.6 4.8-2.6.4-1.4 1.4-2.2 2.8-2.6"/>
+    <path d="M9.5 14.5 18 6a2.1 2.1 0 0 1 3 3l-8.5 8.5"/>
+  </symbol>
+
+  <symbol id="i-deliver" viewBox="0 0 24 24">
+    <path d="M12 3v11M7.5 9.5 12 14l4.5-4.5"/>
+    <path d="M4 16v3.5h16V16"/>
+  </symbol>
+
+  <symbol id="i-rework" viewBox="0 0 24 24">
+    <path d="M4 12a8 8 0 0 1 13.7-5.7L20 8.6"/>
+    <path d="M20 4v4.6h-4.6"/>
+    <path d="M20 12a8 8 0 0 1-13.7 5.7L4 15.4"/>
+    <path d="M4 20v-4.6h4.6"/>
+  </symbol>
+
+  <symbol id="i-wallet" viewBox="0 0 24 24">
+    <rect x="3" y="6" width="18" height="13" rx="2.4"/>
+    <path d="M3 10h18M16.5 14.5h1.8"/>
+  </symbol>
+
+  <symbol id="i-chart" viewBox="0 0 24 24">
+    <path d="M4 20V4"/>
+    <path d="M4 20h16"/>
+    <path d="M8 20v-6M12.5 20V9M17 20v-9.5"/>
+  </symbol>
+
+  <symbol id="i-bell" viewBox="0 0 24 24">
+    <path d="M6.5 17V10a5.5 5.5 0 0 1 11 0v7l1.5 2H5z"/>
+    <path d="M10 20.5a2 2 0 0 0 4 0"/>
+  </symbol>
+
+  <symbol id="i-user" viewBox="0 0 24 24">
+    <circle cx="12" cy="8.5" r="3.8"/>
+    <path d="M4.5 20.5c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4"/>
+  </symbol>
+
+  <symbol id="i-role" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="3"/>
+    <path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/>
+  </symbol>
+
+  <symbol id="i-menu" viewBox="0 0 24 24">
+    <path d="M4 7h16M4 12h16M4 17h10"/>
+  </symbol>
+
+  <symbol id="i-logout" viewBox="0 0 24 24">
+    <path d="M14 4H6v16h8"/>
+    <path d="M17 8.5 20.5 12 17 15.5M10 12h10"/>
+  </symbol>
+
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="10.8" cy="10.8" r="6.3"/>
+    <path d="M15.5 15.5 20.5 20.5"/>
+  </symbol>
+
+  <symbol id="i-plus" viewBox="0 0 24 24">
+    <path d="M12 5v14M5 12h14"/>
+  </symbol>
+
+  <symbol id="i-edit" viewBox="0 0 24 24">
+    <path d="M4 20h4l11-11-4-4L4 16z"/>
+    <path d="M13.5 5.5 18.5 10.5"/>
+  </symbol>
+
+  <symbol id="i-trash" viewBox="0 0 24 24">
+    <path d="M4 7h16M9.5 4h5M6.5 7l1 13h9l1-13"/>
+    <path d="M10.5 11v5M13.5 11v5"/>
+  </symbol>
+
+  <symbol id="i-check" viewBox="0 0 24 24">
+    <path d="M5 12.5 10 17.5 19.5 6.5"/>
+  </symbol>
+
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M6 6l12 12M18 6 6 18"/>
+  </symbol>
+
+  <symbol id="i-upload" viewBox="0 0 24 24">
+    <path d="M12 20V9M7.5 13.5 12 9l4.5 4.5"/>
+    <path d="M4 6V3.5h16V6"/>
+  </symbol>
+
+  <symbol id="i-download" viewBox="0 0 24 24">
+    <path d="M12 3.5v11M7.5 10 12 14.5 16.5 10"/>
+    <path d="M4 17.5v3h16v-3"/>
+  </symbol>
+
+  <symbol id="i-eye" viewBox="0 0 24 24">
+    <path d="M2.5 12S6 6 12 6s9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z"/>
+    <circle cx="12" cy="12" r="2.6"/>
+  </symbol>
+
+  <symbol id="i-clock" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="8.5"/>
+    <path d="M12 7.5V12l3.2 2"/>
+  </symbol>
+
+  <symbol id="i-star" viewBox="0 0 24 24">
+    <path d="m12 4 2.5 5.2 5.7.8-4.1 4 1 5.7L12 17l-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/>
+  </symbol>
+
+  <symbol id="i-location" viewBox="0 0 24 24">
+    <path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/>
+    <circle cx="12" cy="10" r="2.6"/>
+  </symbol>
+</svg>
+
+<div class="portal">
+  <header class="pnav">
+    <div class="pbrand"><div class="logo"><svg class="icon"><use href="#i-camera"/></svg></div>旅拍智约</div>
+    <nav class="plinks"><a href="c-home.html">首页</a>
+<a href="c-packages.html" class="on">套餐</a>
+<a href="c-orders.html">我的订单</a>
+<a href="c-progress.html">我的成片</a>
+<a href="c-profile.html">我的</a></nav>
+    <div class="grow"></div>
+    <span class="tag-role warm">客户</span>
+    <div class="user-chip"><div class="photo s4 av" style="width:26px;height:26px;border-radius:50%"><span></span></div>林知夏 ▾</div>
+  </header>
+  <div class="portal-wrap"><div class="grid g23">
+  <div>
+    <div style="border-radius:12px;overflow:hidden"><div class="photo s2 " style="height:340px;border-radius:12px"><span>三亚 · 海棠湾</span></div></div>
+    <div class="grid g4 mt14"><div class="photo s2 " style="height:72px;border-radius:7px"><span></span></div><div class="photo s1 " style="height:72px;border-radius:7px"><span></span></div><div class="photo s5 " style="height:72px;border-radius:7px"><span></span></div><div class="photo s3 " style="height:72px;border-radius:7px"><span></span></div></div>
+    <div class="card mt14">
+      <div class="card-h"><b>套餐包含</b><span>海岛白纱 · 三亚 3 日</span></div>
+      <div class="grid g2">
+        <div>
+          <div class="kv"><span class="k">拍摄天数</span><span class="v">3 天（含 1 天机动）</span></div>
+          <div class="kv"><span class="k">精修张数</span><span class="v">32 张（超出按 80 元/张加选）</span></div>
+          <div class="kv"><span class="k">原片交付</span><span class="v">不少于 260 张，全给</span></div>
+          <div class="kv"><span class="k">服装</span><span class="v">白纱 2 套 + 便装 2 套</span></div>
+        </div>
+        <div>
+          <div class="kv"><span class="k">化妆造型</span><span class="v">全程跟妆，含 3 次补妆</span></div>
+          <div class="kv"><span class="k">交通</span><span class="v">三亚市内接送</span></div>
+          <div class="kv"><span class="k">交付周期</span><span class="v">拍摄后 7 个工作日内</span></div>
+          <div class="kv"><span class="k">返工</span><span class="v">免费 2 次，超次 50 元/次</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="card mt14">
+      <div class="card-h"><b>拍摄路线</b><span>3 天行程安排</span></div>
+      <ul class="tl"><li class="done"><b>第 1 天 · 海棠湾日出 + 椰林</b> <i>06:00 出发</i><p>日出逆光、椰林白纱，傍晚补一组海边剪影</p></li><li class="cur"><b>第 2 天 · 亚龙湾礁石 + 游艇</b> <i>08:30 出发</i><p>礁石质感与游艇场景，含 1 次换装</p></li><li class=""><b>第 3 天 · 补拍与选片沟通</b> <i>机动</i><p>天气不佳则顺延，或补拍客户指定场景</p></li></ul>
+    </div>
+  </div>
+  <div>
+    <div class="card">
+      <div style="font-size:22px;font-weight:600;color:var(--warm)">¥4,980<span style="font-size:12px;color:var(--t3);font-weight:400"> / 套</span></div>
+      <div style="font-size:12px;color:var(--t3);margin-top:4px">定金 ¥1,500 锁档期，出行前 7 天补尾款</div>
+      <div class="divider"></div>
+      <div class="field"><label>拍摄城市</label><div class="inp" style="width:100%">三亚</div></div>
+      <div class="field"><label>摄影师</label>
+        <div class="sel" style="width:100%"><span>陈屿 · 4.92 分 · 海岛风</span><span class="caret">▾</span></div></div>
+      <div class="field"><label>选择档期（11 月）</label>
+        <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:5px"><div style="border:1px solid var(--line2);border-radius:7px;padding:7px 4px;text-align:center;background:#fff"><div style="font-size:12.5px;font-weight:500">3</div><div style="font-size:10.5px;color:var(--t3);margin-top:2px">—</div></div><div style="border:1px solid var(--line2);border-radius:7px;padding:7px 4px;text-align:center;background:#fff"><div style="font-size:12.5px;font-weight:500">4</div><div style="font-size:10.5px;color:var(--t3);margin-top:2px">—</div></div><div style="border:1px solid var(--line2);border-radius:7px;padding:7px 4px;text-align:center;background:#fff"><div style="font-size:12.5px;font-weight:500">5</div><div style="font-size:10.5px;color:var(--t3);margin-top:2px">—</div></div><div style="border:1px solid var(--p);border-radius:7px;padding:7px 4px;text-align:center;background:var(--pl)"><div style="font-size:12.5px;font-weight:500">6</div><div style="font-size:10.5px;color:var(--p);margin-top:2px">可约</div></div><div style="border:1px solid var(--line2);border-radius:7px;padding:7px 4px;text-align:center;background:#fff"><div style="font-size:12.5px;font-weight:500">7</div><div style="font-size:10.5px;color:var(--t3);margin-top:2px">—</div></div><div style="border:1px solid var(--line2);border-radius:7px;padding:7px 4px;text-align:center;background:#fff"><div style="font-size:12.5px;font-weight:500">8</div><div style="font-size:10.5px;color:var(--t3);margin-top:2px">—</div></div><div style="border:1px solid var(--p);border-radius:7px;padding:7px 4px;text-align:center;background:var(--pl)"><div style="font-size:12.5px;font-weight:500">9</div><div style="font-size:10.5px;color:var(--p);margin-top:2px">可约</div></div><div style="border:1px solid var(--line2);border-radius:7px;padding:7px 4px;text-align:center;background:#fff"><div style="font-size:12.5px;font-weight:500">10</div><div style="font-size:10.5px;color:var(--t3);margin-top:2px">—</div></div><div style="border:1px solid var(--line2);border-radius:7px;padding:7px 4px;text-align:center;background:#fff"><div style="font-size:12.5px;font-weight:500">11</div><div style="font-size:10.5px;color:var(--t3);margin-top:2px">—</div></div><div style="border:1px solid var(--line2);border-radius:7px;padding:7px 4px;text-align:center;background:#fff"><div style="font-size:12.5px;font-weight:500">12</div><div style="font-size:10.5px;color:var(--t3);margin-top:2px">—</div></div><div style="border:1px solid var(--line2);border-radius:7px;padding:7px 4px;text-align:center;background:#fff"><div style="font-size:12.5px;font-weight:500">13</div><div style="font-size:10.5px;color:var(--t3);margin-top:2px">—</div></div><div style="border:1px solid var(--p);border-radius:7px;padding:7px 4px;text-align:center;background:var(--pl)"><div style="font-size:12.5px;font-weight:500">14</div><div style="font-size:10.5px;color:var(--p);margin-top:2px">可约</div></div></div>
+        <div style="font-size:11.5px;color:var(--t3);margin-top:7px">灰显为已被预定，定金支付后档期立即锁定</div>
+      </div>
+      <button class="btn cta" style="width:100%;justify-content:center;margin-top:6px">支付定金 ¥1,500 并锁定档期</button>
+      <div style="font-size:11.5px;color:var(--t3);text-align:center;margin-top:9px">下单后可免费改期 1 次（拍摄前 7 天以上）</div>
+    </div>
+    <div class="mt14"><div class="card"><div class="card-h"><b>摄影师</b><span>陈屿 · 从业 8 年</span></div>
+      <div style="display:flex;gap:10px;align-items:center">
+        <div class="photo s2 " style="width:48px;height:48px;border-radius:50%"><span></span></div>
+        <div><b style="font-size:13px">陈屿</b>
+          <div style="font-size:11.5px;color:var(--t3)">三亚常驻 · 海岛风 · 4.92 分</div>
+          <div style="font-size:11.5px;color:var(--t3)">近 30 天交付 14 单</div></div>
+      </div></div></div>
+  </div>
+</div></div>
+  <div class="pfoot">旅拍智约 · 旅拍预约与修片交付管理系统　|　选片 · 修片 · 交付，全流程可查</div>
+</div>
+</body>
+</html>

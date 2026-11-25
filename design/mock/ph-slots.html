@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>我的档期 · 旅拍智约</title>
+<link rel="stylesheet" href="mock.css">
+<style></style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <defs>
+    <style>
+      symbol { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <symbol id="i-dashboard" viewBox="0 0 24 24">
+    <rect x="3" y="3" width="7.5" height="7.5" rx="1.6"/>
+    <rect x="13.5" y="3" width="7.5" height="4.5" rx="1.6"/>
+    <rect x="13.5" y="10.5" width="7.5" height="10.5" rx="1.6"/>
+    <rect x="3" y="13.5" width="7.5" height="7.5" rx="1.6"/>
+  </symbol>
+
+  <symbol id="i-package" viewBox="0 0 24 24">
+    <path d="M3 8.5 12 3l9 5.5v7L12 21l-9-5.5z"/>
+    <path d="M3 8.5 12 14l9-5.5M12 14v7"/>
+  </symbol>
+
+  <symbol id="i-camera" viewBox="0 0 24 24">
+    <path d="M3 8.5h3l1.6-2.2h8.8L18 8.5h3v10.5H3z"/>
+    <circle cx="12" cy="13.5" r="3.4"/>
+  </symbol>
+
+  <symbol id="i-calendar" viewBox="0 0 24 24">
+    <rect x="3.5" y="5" width="17" height="16" rx="2"/>
+    <path d="M3.5 10h17M8 3v4M16 3v4"/>
+    <path d="M8 14h2.5M13.5 14H16M8 17.5h2.5"/>
+  </symbol>
+
+  <symbol id="i-order" viewBox="0 0 24 24">
+    <path d="M6 3h9l4 4v14H6z"/>
+    <path d="M15 3v4h4M9 12h6M9 16h4"/>
+  </symbol>
+
+  <symbol id="i-image" viewBox="0 0 24 24">
+    <rect x="3.5" y="4.5" width="17" height="15" rx="2"/>
+    <circle cx="8.6" cy="9.6" r="1.6"/>
+    <path d="M3.5 16.5 9 12l3.6 3.2L16 12.5l4.5 4"/>
+  </symbol>
+
+  <symbol id="i-brush" viewBox="0 0 24 24">
+    <path d="M4 20c2.6.4 4.2-.6 4.8-2.6.4-1.4 1.4-2.2 2.8-2.6"/>
+    <path d="M9.5 14.5 18 6a2.1 2.1 0 0 1 3 3l-8.5 8.5"/>
+  </symbol>
+
+  <symbol id="i-deliver" viewBox="0 0 24 24">
+    <path d="M12 3v11M7.5 9.5 12 14l4.5-4.5"/>
+    <path d="M4 16v3.5h16V16"/>
+  </symbol>
+
+  <symbol id="i-rework" viewBox="0 0 24 24">
+    <path d="M4 12a8 8 0 0 1 13.7-5.7L20 8.6"/>
+    <path d="M20 4v4.6h-4.6"/>
+    <path d="M20 12a8 8 0 0 1-13.7 5.7L4 15.4"/>
+    <path d="M4 20v-4.6h4.6"/>
+  </symbol>
+
+  <symbol id="i-wallet" viewBox="0 0 24 24">
+    <rect x="3" y="6" width="18" height="13" rx="2.4"/>
+    <path d="M3 10h18M16.5 14.5h1.8"/>
+  </symbol>
+
+  <symbol id="i-chart" viewBox="0 0 24 24">
+    <path d="M4 20V4"/>
+    <path d="M4 20h16"/>
+    <path d="M8 20v-6M12.5 20V9M17 20v-9.5"/>
+  </symbol>
+
+  <symbol id="i-bell" viewBox="0 0 24 24">
+    <path d="M6.5 17V10a5.5 5.5 0 0 1 11 0v7l1.5 2H5z"/>
+    <path d="M10 20.5a2 2 0 0 0 4 0"/>
+  </symbol>
+
+  <symbol id="i-user" viewBox="0 0 24 24">
+    <circle cx="12" cy="8.5" r="3.8"/>
+    <path d="M4.5 20.5c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4"/>
+  </symbol>
+
+  <symbol id="i-role" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="3"/>
+    <path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/>
+  </symbol>
+
+  <symbol id="i-menu" viewBox="0 0 24 24">
+    <path d="M4 7h16M4 12h16M4 17h10"/>
+  </symbol>
+
+  <symbol id="i-logout" viewBox="0 0 24 24">
+    <path d="M14 4H6v16h8"/>
+    <path d="M17 8.5 20.5 12 17 15.5M10 12h10"/>
+  </symbol>
+
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="10.8" cy="10.8" r="6.3"/>
+    <path d="M15.5 15.5 20.5 20.5"/>
+  </symbol>
+
+  <symbol id="i-plus" viewBox="0 0 24 24">
+    <path d="M12 5v14M5 12h14"/>
+  </symbol>
+
+  <symbol id="i-edit" viewBox="0 0 24 24">
+    <path d="M4 20h4l11-11-4-4L4 16z"/>
+    <path d="M13.5 5.5 18.5 10.5"/>
+  </symbol>
+
+  <symbol id="i-trash" viewBox="0 0 24 24">
+    <path d="M4 7h16M9.5 4h5M6.5 7l1 13h9l1-13"/>
+    <path d="M10.5 11v5M13.5 11v5"/>
+  </symbol>
+
+  <symbol id="i-check" viewBox="0 0 24 24">
+    <path d="M5 12.5 10 17.5 19.5 6.5"/>
+  </symbol>
+
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M6 6l12 12M18 6 6 18"/>
+  </symbol>
+
+  <symbol id="i-upload" viewBox="0 0 24 24">
+    <path d="M12 20V9M7.5 13.5 12 9l4.5 4.5"/>
+    <path d="M4 6V3.5h16V6"/>
+  </symbol>
+
+  <symbol id="i-download" viewBox="0 0 24 24">
+    <path d="M12 3.5v11M7.5 10 12 14.5 16.5 10"/>
+    <path d="M4 17.5v3h16v-3"/>
+  </symbol>
+
+  <symbol id="i-eye" viewBox="0 0 24 24">
+    <path d="M2.5 12S6 6 12 6s9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z"/>
+    <circle cx="12" cy="12" r="2.6"/>
+  </symbol>
+
+  <symbol id="i-clock" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="8.5"/>
+    <path d="M12 7.5V12l3.2 2"/>
+  </symbol>
+
+  <symbol id="i-star" viewBox="0 0 24 24">
+    <path d="m12 4 2.5 5.2 5.7.8-4.1 4 1 5.7L12 17l-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/>
+  </symbol>
+
+  <symbol id="i-location" viewBox="0 0 24 24">
+    <path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/>
+    <circle cx="12" cy="10" r="2.6"/>
+  </symbol>
+</svg>
+
+<div class="app">
+  <aside class="sider">
+    <div class="brand">
+      <div class="logo"><svg class="icon lg"><use href="#i-camera"/></svg></div>
+      <div><b>旅拍智约</b><span>TRAVEL SHOT STUDIO</span></div>
+    </div>
+    <nav class="nav"><div class="grp">我的工作</div>
+<a href="ph-slots.html" class="on"><svg class="icon"><use href="#i-calendar"/></svg>我的档期</a>
+<a href="ph-orders.html"><svg class="icon"><use href="#i-camera"/></svg>我的拍摄单</a>
+<div class="grp">系统</div>
+<a href="m-profile.html"><svg class="icon"><use href="#i-user"/></svg>个人中心</a></nav>
+    <div class="foot">
+      <div class="photo s2 av" style="width:26px;height:26px;border-radius:50%"><span></span></div>
+      <div><b>周晓棠</b><i>摄影师</i></div>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="crumb">首页 / <b>我的档期</b></div>
+      <div class="grow"></div>
+      <span class="tag-role ice">摄影师</span>
+      <div class="bell"><svg class="icon"><use href="#i-bell"/></svg><i>1</i></div>
+      <div class="user-chip"><div class="photo s2 av" style="width:26px;height:26px;border-radius:50%"><span></span></div>周晓棠 ▾</div>
+    </header>
+    <div class="content">
+      <div class="page-head"><h1>我的档期</h1><p>只能维护分配给自己的档期 · 已锁定的日期不可改</p></div>
+      <div class="grid g4">
+  <div class="card kpi ok">
+  <div class="lb"><svg class="icon"><use href="#i-calendar"/></svg>本月可约</div>
+  <div class="vl">15<em>天</em></div>
+  <div class="sub">客户可直接预约</div>
+</div>
+  <div class="card kpi warm">
+  <div class="lb"><svg class="icon"><use href="#i-order"/></svg>已锁定</div>
+  <div class="vl">5<em>天</em></div>
+  <div class="sub">定金支付后锁定</div>
+</div>
+  <div class="card kpi bad">
+  <div class="lb"><svg class="icon"><use href="#i-clock"/></svg>停用</div>
+  <div class="vl">2<em>天</em></div>
+  <div class="sub">休假 / 设备检修</div>
+</div>
+  <div class="card kpi ">
+  <div class="lb"><svg class="icon"><use href="#i-camera"/></svg>在拍</div>
+  <div class="vl">1<em>单</em></div>
+  <div class="sub">11-05 三亚 3 日</div>
+</div>
+</div>
+<div class="grid g23 mt14">
+  <div class="card"><div class="card-h"><b>我的档期日历</b><span>2026 年 11 月 · 点击日期切换开/停</span></div><div style="margin-top:4px"><div style="display:grid;grid-template-columns:repeat(7,1fr);gap:5px"><div style="font-size:11px;color:var(--t3);text-align:center">日</div><div style="font-size:11px;color:var(--t3);text-align:center">一</div><div style="font-size:11px;color:var(--t3);text-align:center">二</div><div style="font-size:11px;color:var(--t3);text-align:center">三</div><div style="font-size:11px;color:var(--t3);text-align:center">四</div><div style="font-size:11px;color:var(--t3);text-align:center">五</div><div style="font-size:11px;color:var(--t3);text-align:center">六</div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">1</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">2</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">3</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">4</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">5</b><div style="margin-top:5px"><span class="pill info">已定</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">6</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">7</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">8</b><div style="margin-top:5px"><span class="pill">停用</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">9</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">10</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">11</b><div style="margin-top:5px"><span class="pill info">已定</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">12</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">13</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">14</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">15</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">16</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">17</b><div style="margin-top:5px"><span class="pill info">已定</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">18</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">19</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">20</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">21</b><div style="margin-top:5px"><span class="pill">停用</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">22</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">23</b><div style="margin-top:5px"><span class="pill info">已定</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">24</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">25</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">26</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">27</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">28</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">29</b><div style="margin-top:5px"><span class="pill info">已定</span></div></div><div style="border:1px solid var(--line2);border-radius:7px;min-height:66px;padding:5px 6px"><b style="font-size:12.5px">30</b><div style="margin-top:5px"><span class="pill ok">可约</span></div></div></div></div></div>
+  <div class="card"><div class="card-h"><b>档期操作</b><span>变更会影响客户可预约范围</span></div>
+    <div class="field"><label>日期范围</label><div class="inp" style="width:100%">2026-11-01 ~ 2026-11-30</div></div>
+    <div class="field"><label>操作</label><div class="sel" style="width:100%"><span>批量设为可约</span><span class="caret">▾</span></div></div>
+    <button class="btn pri" style="width:100%;justify-content:center">应用到所选日期</button>
+    <div style="font-size:11.5px;color:var(--t3);margin-top:12px;line-height:1.8">
+      已被订单占用的日期不可改为可约，需先与店长确认改派或取消。</div></div>
+</div>
+<div class="card mt14"><table class="tb"><thead><tr><th class="">日期</th><th class="">状态</th><th class="">占用订单</th><th class="">客户</th><th class="">拍摄城市</th></tr></thead><tbody><tr><td class=""><span class="num">2026-11-05</span></td><td class=""><span class="pill info">已定</span></td><td class=""><span class="num">SO202610280012</span></td><td class="">林知夏</td><td class="">三亚</td></tr><tr><td class=""><span class="num">2026-11-11</span></td><td class=""><span class="pill info">已定</span></td><td class=""><span class="num">SO202610300021</span></td><td class="">周予安</td><td class="">上海</td></tr><tr><td class=""><span class="num">2026-11-06</span></td><td class=""><span class="pill ok">可约</span></td><td class="">—</td><td class="">—</td><td class="">—</td></tr><tr><td class=""><span class="num">2026-11-07</span></td><td class=""><span class="pill ok">可约</span></td><td class="">—</td><td class="">—</td><td class="">—</td></tr><tr><td class=""><span class="num">2026-11-08</span></td><td class=""><span class="pill ">停用</span></td><td class="">—</td><td class="">—</td><td class="">—</td></tr></tbody></table></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
